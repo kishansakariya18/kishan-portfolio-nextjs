@@ -1,3 +1,17 @@
+export type PortfolioProject = {
+  title: string;
+  category: string;
+  year?: string;
+  description: string;
+  stack: string[];
+  challenge?: string;
+  approach?: string;
+  outcome?: string;
+  metric: string;
+  kind: string;
+  url?: string;
+};
+
 export const profile = {
   name: "Kishan Sakariya",
   headline: "Engineering systems that scale.",
@@ -27,13 +41,14 @@ export const profile = {
     {category:"Engineering strengths",items:["System design","Problem solving","Critical thinking","Requirement gathering","Translating business requirements into technical solutions","Debugging","Code review"]},
   ],
   projects: [
+    {title:"protoAI",category:"Personal projects",description:"A personal project for showcasing client-facing work. Explore the live protoAI project workspace.",stack:[],metric:"Client showcase",kind:"prototype",url:"https://transcripttomockup.onrender.com/projects"},
     {title:"AI-Powered Sales Agent",category:"AI & automation",year:"2026",description:"An AI-powered agent automating B2B prospect discovery, lead generation, research, and verification end to end.",stack:["Node.js","OpenRouter","Apollo.io","SerpAPI","Chromium"],challenge:"Automate time-intensive prospect research while improving lead data quality.",approach:"Orchestrated multiple LLMs with OpenRouter for research, analysis and decision-making. Integrated Apollo.io for company and contact data, SerpAPI for search, and Chromium for automated website navigation and validation.",outcome:"Delivered an end-to-end prospect discovery and automated verification workflow, improving lead data quality.",metric:"End-to-end AI automation",kind:"ai"},
-    {title:"Betchief",category:"Real-time platforms",year:"2026",description:"A high-concurrency real-time sportsbook backend supporting tens of thousands of concurrent users.",stack:["Node.js","Express.js","Socket.IO","MySQL","Redis","RabbitMQ"],challenge:"Keep low-latency real-time transactions reliable under heavy traffic and ensure financial data consistency.",approach:"Optimized queries and Redis caching with fallbacks, built concurrent transaction handling to prevent race conditions, and designed RabbitMQ asynchronous workflows; contributed to a microservices transition.",outcome:"Reduced system latency by 40%, improved uptime to 99.9%+, and supported tens of thousands of concurrent users.",metric:"40% lower latency",kind:"engineering"},
+    {title:"Betchief",url:"https://betchief.ng/",category:"Real-time platforms",year:"2026",description:"A high-concurrency real-time sportsbook backend supporting tens of thousands of concurrent users.",stack:["Node.js","Express.js","Socket.IO","MySQL","Redis","RabbitMQ"],challenge:"Keep low-latency real-time transactions reliable under heavy traffic and ensure financial data consistency.",approach:"Optimized queries and Redis caching with fallbacks, built concurrent transaction handling to prevent race conditions, and designed RabbitMQ asynchronous workflows; contributed to a microservices transition.",outcome:"Reduced system latency by 40%, improved uptime to 99.9%+, and supported tens of thousands of concurrent users.",metric:"40% lower latency",kind:"engineering"},
     {title:"Valuepay Global",category:"Payments",year:"2026",description:"A scalable payment cashier platform supporting pay-in and payout workflows for iGaming merchants.",stack:["Node.js","Express.js","PostgreSQL","Redis","BullMQ"],challenge:"Support multiple payment providers and reliable asynchronous transaction status handling.",approach:"Integrated API-based, wallet-based, QR and redirect payment gateways with webhook, polling, retries and timeout handling. Built asynchronous status polling and time-sensitive transaction workflows with BullMQ.",outcome:"Implemented a reliable, scalable cashier platform for multiple pay-in and payout workflows.",metric:"Multi-gateway payments",kind:"payments"},
-    {title:"BetNexus",category:"Real-time platforms",year:"2024–25",description:"Secure, scalable platform APIs for game logic, authentication, wallets, leaderboards and analytics.",stack:["Node.js","Express.js","React.js","MySQL","MongoDB"],challenge:"Scale core backend modules and data access under heavy traffic.",approach:"Designed secure REST APIs, optimized MySQL and MongoDB access, and contributed to migration from monolith to microservices.",outcome:"Improved scalability and deployment efficiency through microservices architecture.",metric:"Microservices migration",kind:"engineering"},
+    {title:"MagicianBet",url:"https://magicianbet.com/",category:"Real-time platforms",year:"2024–25",description:"Secure, scalable platform APIs for game logic, authentication, wallets, leaderboards and analytics.",stack:["Node.js","Express.js","React.js","MySQL","MongoDB"],challenge:"Scale core backend modules and data access under heavy traffic.",approach:"Designed secure REST APIs, optimized MySQL and MongoDB access, and contributed to migration from monolith to microservices.",outcome:"Improved scalability and deployment efficiency through microservices architecture.",metric:"Microservices migration",kind:"engineering"},
     {title:"Gamifai",category:"SaaS",year:"2024",description:"A reward-based SaaS engine and React admin panel integrating virtual and real rewards from user events.",stack:["Node.js","React.js","MongoDB","Redis","RabbitMQ"],challenge:"Enable reward-based engagement through API and frontend widget integration.",approach:"Engineered an event-triggered rewards engine for coins, trophies, cash and gifts, and built the React.js admin panel.",outcome:"Delivered integrated virtual and real reward workflows and an administration interface.",metric:"Event-driven rewards",kind:"product"},
     {title:"Twelfthman",category:"Real-time platforms",year:"2022",description:"High-performance backend services for a large-scale fantasy sports platform.",stack:["Node.js","Express.js","MySQL","Redis","RabbitMQ"],challenge:"Improve scalability, data retrieval, and product engagement across the platform's core modules.",approach:"Implemented microservices, optimized MySQL queries, added Redis caching, and offloaded asynchronous tasks with RabbitMQ.",outcome:"Achieved 50% faster data retrieval and delivered features that contributed to a 20% increase in user retention.",metric:"50% faster data retrieval",kind:"engineering"},
-  ],
+  ] as PortfolioProject[],
   achievements: [
     {value:"300+",title:"DSA problems solved",detail:"Across coding platforms"},
     {value:"30+",title:"Day GFG POTD streak",detail:"Consistent problem solving"},
