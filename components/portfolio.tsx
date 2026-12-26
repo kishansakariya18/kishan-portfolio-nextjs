@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import { ArrowDown, ArrowUpRight, ArrowRight, Aperture, Braces, BriefcaseBusiness, ChevronDown, Code2, Command, Download, FileText, Github, Globe2, GraduationCap, Layers3, Linkedin, Mail, Menu, Moon, Send, Sun, Terminal, X, Copy, Check, Search, Upload, CircleDot, Monitor, Boxes, Workflow, Shield, Sparkles } from "lucide-react";
 import { profile } from "../data/profile";
 
@@ -31,11 +32,11 @@ function OrbitVisual() {
   return <div className="orbit-wrap" ref={ref} onPointerMove={onMove} onPointerLeave={()=>{ref.current?.style.setProperty("--rx","0deg");ref.current?.style.setProperty("--ry","0deg")}}>
     <div className="orbit-scene">
       <div className="orbit-grid"/><div className="orbit-glow"/><div className="orbit orbit-a"/><div className="orbit orbit-b"/><div className="orbit orbit-c"/><div className="orbit-satellite satellite-a"><Code2/></div><div className="orbit-satellite satellite-b"><Layers3/></div><div className="orbit-satellite satellite-c"><Terminal/></div>
-      <div className="orb-center"><div className="orb-text">ks<span>.</span></div><div className="orb-shine"/></div>
-      <span className="orbit-caption">IDEAS <i/> CODE <i/> IMPACT</span>
-      <div className="orbit-ui-label"><span className="tiny-dot"/> KISHAN / ENGINEERING</div>
+      <div className="portrait-frame">
+        <Image src="/kishan-sakariya.webp" alt="Professional headshot of Kishan Sakariya" width={1254} height={1254} sizes="(max-width: 470px) 65vw, (max-width: 780px) 285px, 310px" preload className="hero-portrait"/>
+      </div>
     </div>
-    <div className="orbit-foot"><span><CircleDot size={14}/> Interactive workspace</span><span>Move to explore <span className="desktop-only">↗</span></span></div>
+    <div className="orbit-foot"><span><CircleDot size={14}/> Interactive portrait</span><span>Move to explore <span className="desktop-only">↗</span></span></div>
   </div>;
 }
 export default function Portfolio() {
