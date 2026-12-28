@@ -32,7 +32,13 @@ export const profile = {
     {company:"Nxgn Sports Interactive · Ahmedabad, India",role:"Backend Developer Intern",period:"Jan 2023 – Apr 2023",summary:"Gained hands-on experience in scalable server-side architecture and production-grade API development.",achievements:["Built production-grade REST APIs for a real-money game."],technologies:["REST APIs","Backend architecture"]},
   ],
   education: [{qualification:"B.E. · Electronics and Communication",institution:"Vishwakarma Government Engineering College, Gujarat, India",period:"Jul 2019 – May 2023 · CGPA 7.89"}],
-  certifications: [{title:"JavaScript Algorithms and Data Structures",issuer:"freeCodeCamp"},{title:"Programming for Everybody",issuer:"University of Michigan · Coursera"}],
+  certifications: [
+    {title:"Crash Course: AWS Basics",issuer:"KodeKloud",url:"https://learn.kodekloud.com/certificate/f93599d9-bb79-4a0f-90fc-774bdd588201"},
+    {title:"Claude Code 101",issuer:"Claude Academy",url:"https://academy.claude.com/verify/94d255a0a374745ac7bc2124614ff77b"},
+    {title:"AWS for Beginners",issuer:"Great Learning",url:"https://www.mygreatlearning.com/certificate/DVCVYPKC?referrer_code=GLP99QRE5VRUE"},
+    {title:"JavaScript Algorithms and Data Structures",issuer:"freeCodeCamp"},
+    {title:"Programming for Everybody",issuer:"University of Michigan · Coursera"},
+  ] as {title:string;issuer:string;url?:string}[],
   skills: [
     {category:"Backend",items:["Node.js","TypeScript","JavaScript","Express.js","REST APIs","Microservices","Socket.IO","RabbitMQ","BullMQ","Webhooks","Asynchronous processing","Sequelize","Mongoose"]},
     {category:"Frontend",items:["React.js","HTML","CSS","JavaScript","TypeScript"]},
